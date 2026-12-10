@@ -1,0 +1,376 @@
+{
+  "metadata": {
+    "synthetic": true,
+    "seed": 20261210,
+    "generated_order_lines": 48000,
+    "period_start": "2024-01-01",
+    "period_end": "2025-12-01"
+  },
+  "headline": {
+    "revenue": 152070905.25,
+    "contribution": 52238046.48,
+    "contribution_margin": 0.343511,
+    "revenue_below_guardrail": 61099558.88,
+    "revenue_below_guardrail_share": 0.401783,
+    "recoverable_opportunity": 1384640.56,
+    "latest_quarter_margin": 0.346328
+  },
+  "price_volume_mix": {
+    "revenue_2024": 75145532.75,
+    "revenue_2025": 76925372.5,
+    "change": 1779839.75,
+    "price_effect": 2543214.39,
+    "volume_effect": -504410.32,
+    "mix_effect": -258964.32
+  },
+  "by_category": [
+    {
+      "label": "Automation",
+      "lines": 11927,
+      "revenue": 71336879.48,
+      "contribution": 23124867.53,
+      "margin_rate": 0.324164,
+      "below_guardrail_rate": 0.42844,
+      "gross_leakage": 1176165.58,
+      "recoverable_opportunity": 646892.3
+    },
+    {
+      "label": "Electrical",
+      "lines": 12119,
+      "revenue": 42127489.96,
+      "contribution": 14153570.0,
+      "margin_rate": 0.33597,
+      "below_guardrail_rate": 0.42487,
+      "gross_leakage": 685946.42,
+      "recoverable_opportunity": 377271.88
+    },
+    {
+      "label": "Maintenance",
+      "lines": 12066,
+      "revenue": 25585443.66,
+      "contribution": 9429587.76,
+      "margin_rate": 0.368553,
+      "below_guardrail_rate": 0.431212,
+      "gross_leakage": 431255.16,
+      "recoverable_opportunity": 237191.01
+    },
+    {
+      "label": "Safety",
+      "lines": 11888,
+      "revenue": 13021092.15,
+      "contribution": 5530021.19,
+      "margin_rate": 0.424697,
+      "below_guardrail_rate": 0.429509,
+      "gross_leakage": 224154.48,
+      "recoverable_opportunity": 123285.37
+    }
+  ],
+  "by_segment": [
+    {
+      "label": "Enterprise",
+      "lines": 14500,
+      "revenue": 79529531.49,
+      "contribution": 26244652.16,
+      "margin_rate": 0.329999,
+      "below_guardrail_rate": 0.390414,
+      "gross_leakage": 1224957.8,
+      "recoverable_opportunity": 673727.38
+    },
+    {
+      "label": "Mid-market",
+      "lines": 20552,
+      "revenue": 57001228.97,
+      "contribution": 20160361.99,
+      "margin_rate": 0.353683,
+      "below_guardrail_rate": 0.45796,
+      "gross_leakage": 1042481.45,
+      "recoverable_opportunity": 573366.42
+    },
+    {
+      "label": "SMB",
+      "lines": 12948,
+      "revenue": 15540144.79,
+      "contribution": 5833032.33,
+      "margin_rate": 0.375353,
+      "below_guardrail_rate": 0.42439,
+      "gross_leakage": 250082.39,
+      "recoverable_opportunity": 137546.76
+    }
+  ],
+  "by_region": [
+    {
+      "label": "West",
+      "lines": 12640,
+      "revenue": 40966960.34,
+      "contribution": 13756015.67,
+      "margin_rate": 0.335783,
+      "below_guardrail_rate": 0.430222,
+      "gross_leakage": 671280.17,
+      "recoverable_opportunity": 369205.33
+    },
+    {
+      "label": "Midwest",
+      "lines": 11621,
+      "revenue": 37551027.26,
+      "contribution": 13079709.45,
+      "margin_rate": 0.348318,
+      "below_guardrail_rate": 0.429567,
+      "gross_leakage": 642162.39,
+      "recoverable_opportunity": 353190.11
+    },
+    {
+      "label": "South",
+      "lines": 12054,
+      "revenue": 36781828.12,
+      "contribution": 12644659.01,
+      "margin_rate": 0.343775,
+      "below_guardrail_rate": 0.430894,
+      "gross_leakage": 623740.71,
+      "recoverable_opportunity": 343058.31
+    },
+    {
+      "label": "Northeast",
+      "lines": 11685,
+      "revenue": 36771089.53,
+      "contribution": 12757662.35,
+      "margin_rate": 0.346948,
+      "below_guardrail_rate": 0.423107,
+      "gross_leakage": 580338.37,
+      "recoverable_opportunity": 319186.81
+    }
+  ],
+  "by_channel": [
+    {
+      "label": "Partner",
+      "lines": 14054,
+      "revenue": 42745343.74,
+      "contribution": 14066218.32,
+      "margin_rate": 0.32907,
+      "below_guardrail_rate": 0.630354,
+      "gross_leakage": 1190697.87,
+      "recoverable_opportunity": 654885.15
+    },
+    {
+      "label": "Direct",
+      "lines": 25224,
+      "revenue": 80675371.52,
+      "contribution": 27879552.0,
+      "margin_rate": 0.345577,
+      "below_guardrail_rate": 0.390303,
+      "gross_leakage": 1146011.96,
+      "recoverable_opportunity": 630308.59
+    },
+    {
+      "label": "Digital",
+      "lines": 8722,
+      "revenue": 28650189.99,
+      "contribution": 10292276.16,
+      "margin_rate": 0.359239,
+      "below_guardrail_rate": 0.213712,
+      "gross_leakage": 180811.81,
+      "recoverable_opportunity": 99446.82
+    }
+  ],
+  "review_queue": [
+    {
+      "label": "C0211",
+      "lines": 197,
+      "revenue": 1178565.31,
+      "contribution": 386378.46,
+      "margin_rate": 0.327838,
+      "below_guardrail_rate": 0.456853,
+      "gross_leakage": 24146.59,
+      "recoverable_opportunity": 13280.7
+    },
+    {
+      "label": "C0009",
+      "lines": 225,
+      "revenue": 1324658.92,
+      "contribution": 419660.52,
+      "margin_rate": 0.316806,
+      "below_guardrail_rate": 0.444444,
+      "gross_leakage": 24053.68,
+      "recoverable_opportunity": 13229.59
+    },
+    {
+      "label": "C0162",
+      "lines": 206,
+      "revenue": 1262683.24,
+      "contribution": 415717.2,
+      "margin_rate": 0.329233,
+      "below_guardrail_rate": 0.38835,
+      "gross_leakage": 23358.27,
+      "recoverable_opportunity": 12847.04
+    },
+    {
+      "label": "C0084",
+      "lines": 195,
+      "revenue": 1027563.74,
+      "contribution": 340920.96,
+      "margin_rate": 0.331776,
+      "below_guardrail_rate": 0.415385,
+      "gross_leakage": 22795.24,
+      "recoverable_opportunity": 12537.38
+    },
+    {
+      "label": "C0193",
+      "lines": 195,
+      "revenue": 935233.19,
+      "contribution": 304038.22,
+      "margin_rate": 0.325093,
+      "below_guardrail_rate": 0.451282,
+      "gross_leakage": 22662.13,
+      "recoverable_opportunity": 12464.1
+    },
+    {
+      "label": "C0198",
+      "lines": 200,
+      "revenue": 1168474.27,
+      "contribution": 389035.44,
+      "margin_rate": 0.332943,
+      "below_guardrail_rate": 0.405,
+      "gross_leakage": 20959.98,
+      "recoverable_opportunity": 11528.01
+    },
+    {
+      "label": "C0025",
+      "lines": 196,
+      "revenue": 1141631.13,
+      "contribution": 365334.41,
+      "margin_rate": 0.320011,
+      "below_guardrail_rate": 0.418367,
+      "gross_leakage": 20856.58,
+      "recoverable_opportunity": 11471.11
+    },
+    {
+      "label": "C0214",
+      "lines": 199,
+      "revenue": 1150169.8,
+      "contribution": 371873.05,
+      "margin_rate": 0.32332,
+      "below_guardrail_rate": 0.40201,
+      "gross_leakage": 20836.55,
+      "recoverable_opportunity": 11460.11
+    },
+    {
+      "label": "C0190",
+      "lines": 192,
+      "revenue": 1078600.08,
+      "contribution": 341079.9,
+      "margin_rate": 0.316225,
+      "below_guardrail_rate": 0.390625,
+      "gross_leakage": 20606.01,
+      "recoverable_opportunity": 11333.3
+    },
+    {
+      "label": "C0208",
+      "lines": 205,
+      "revenue": 1182635.79,
+      "contribution": 378486.93,
+      "margin_rate": 0.320037,
+      "below_guardrail_rate": 0.409756,
+      "gross_leakage": 20365.74,
+      "recoverable_opportunity": 11201.17
+    },
+    {
+      "label": "C0150",
+      "lines": 207,
+      "revenue": 1160326.72,
+      "contribution": 387713.61,
+      "margin_rate": 0.334142,
+      "below_guardrail_rate": 0.391304,
+      "gross_leakage": 20008.75,
+      "recoverable_opportunity": 11004.82
+    },
+    {
+      "label": "C0033",
+      "lines": 202,
+      "revenue": 1101810.54,
+      "contribution": 357563.56,
+      "margin_rate": 0.324524,
+      "below_guardrail_rate": 0.425743,
+      "gross_leakage": 19874.0,
+      "recoverable_opportunity": 10930.72
+    },
+    {
+      "label": "C0195",
+      "lines": 228,
+      "revenue": 1359631.3,
+      "contribution": 436990.18,
+      "margin_rate": 0.321403,
+      "below_guardrail_rate": 0.328947,
+      "gross_leakage": 19846.06,
+      "recoverable_opportunity": 10915.35
+    },
+    {
+      "label": "C0069",
+      "lines": 214,
+      "revenue": 1227493.87,
+      "contribution": 404774.87,
+      "margin_rate": 0.329757,
+      "below_guardrail_rate": 0.439252,
+      "gross_leakage": 19844.6,
+      "recoverable_opportunity": 10914.53
+    },
+    {
+      "label": "C0068",
+      "lines": 208,
+      "revenue": 1196186.52,
+      "contribution": 387409.25,
+      "margin_rate": 0.32387,
+      "below_guardrail_rate": 0.370192,
+      "gross_leakage": 19821.08,
+      "recoverable_opportunity": 10901.58
+    },
+    {
+      "label": "C0171",
+      "lines": 198,
+      "revenue": 1132441.89,
+      "contribution": 377268.4,
+      "margin_rate": 0.333146,
+      "below_guardrail_rate": 0.409091,
+      "gross_leakage": 19716.11,
+      "recoverable_opportunity": 10843.82
+    },
+    {
+      "label": "C0037",
+      "lines": 202,
+      "revenue": 1058085.0,
+      "contribution": 353295.76,
+      "margin_rate": 0.333901,
+      "below_guardrail_rate": 0.391089,
+      "gross_leakage": 19568.5,
+      "recoverable_opportunity": 10762.72
+    },
+    {
+      "label": "C0085",
+      "lines": 214,
+      "revenue": 1120122.23,
+      "contribution": 376830.38,
+      "margin_rate": 0.336419,
+      "below_guardrail_rate": 0.406542,
+      "gross_leakage": 19230.75,
+      "recoverable_opportunity": 10576.93
+    },
+    {
+      "label": "C0118",
+      "lines": 205,
+      "revenue": 1076730.02,
+      "contribution": 355601.97,
+      "margin_rate": 0.330261,
+      "below_guardrail_rate": 0.439024,
+      "gross_leakage": 19149.3,
+      "recoverable_opportunity": 10532.15
+    },
+    {
+      "label": "C0165",
+      "lines": 226,
+      "revenue": 1234033.17,
+      "contribution": 397989.88,
+      "margin_rate": 0.322511,
+      "below_guardrail_rate": 0.376106,
+      "gross_leakage": 19066.08,
+      "recoverable_opportunity": 10486.36
+    }
+  ]
+}

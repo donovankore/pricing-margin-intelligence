@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>Pricing & Margin Intelligence</title>
+    <style>
+      :root { --ink:#07130d; --paper:#f2efe6; --green:#c6ff32; --muted:#849087; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--ink); color:var(--paper); font-family:Arial,Helvetica,sans-serif; }
+      main { min-height:100vh; padding:42px; background:radial-gradient(circle at 80% 5%,#163d28 0,transparent 38%); }
+      header { display:grid; grid-template-columns:1.7fr 1fr; gap:40px; align-items:end; border-bottom:1px solid #425047; padding-bottom:34px; }
+      .eyebrow, small { text-transform:uppercase; letter-spacing:.15em; font-size:12px; }
+      h1 { max-width:950px; margin:22px 0 0; font-size:clamp(54px,7.4vw,118px); line-height:.82; letter-spacing:-.075em; }
+      header p { font-size:22px; line-height:1.35; color:#c4ccc5; }
+      .metrics { display:grid; grid-template-columns:repeat(4,1fr); border-bottom:1px solid #425047; }
+      .metric { min-height:170px; padding:28px 24px; border-right:1px solid #425047; }
+      .metric:last-child { border-right:0; }
+      .metric strong { display:block; color:var(--green); font-size:46px; letter-spacing:-.05em; }
+      .metric span { display:block; margin-top:26px; color:#c4ccc5; }
+      .grid { display:grid; grid-template-columns:1.35fr 1fr; gap:40px; padding-top:40px; }
+      .panel { border:1px solid #425047; padding:28px; background:rgba(4,13,8,.6); }
+      .panel h2 { margin:8px 0 30px; font-size:28px; }
+      .bar-row { display:grid; grid-template-columns:115px 1fr 80px; gap:15px; align-items:center; margin:20px 0; }
+      .bar { height:18px; background:#24372b; }
+      .bar i { display:block; height:100%; background:var(--green); }
+      .bridge { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:#425047; }
+      .bridge div { min-height:150px; padding:22px; background:#0a1b11; }
+      .bridge strong { display:block; margin-top:28px; font-size:34px; color:var(--green); }
+      .note { margin-top:28px; color:#99a59c; line-height:1.5; }
+      @media(max-width:760px){ main{padding:22px} header,.grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.metric:nth-child(2){border-right:0}h1{font-size:56px}.bridge{grid-template-columns:1fr}.bar-row{grid-template-columns:90px 1fr 70px} }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div><span class="eyebrow">Synthetic data · Commercial analytics · 2024–2025</span><h1>PRICING &<br />MARGIN<br />INTELLIGENCE.</h1></div>
+        <p>Find the accounts, categories and channels where discounting crosses the stated guardrail—then size a controlled recovery case.</p>
+      </header>
+      <section class="metrics" id="metrics"></section>
+      <section class="grid">
+        <article class="panel"><small>Recovery priority</small><h2>Modeled opportunity by category</h2><div id="bars"></div></article>
+        <article class="panel"><small>2025 vs 2024</small><h2>Price-volume-mix bridge</h2><div class="bridge" id="bridge"></div><p class="note">Synthetic scenario. Opportunity excludes demand elasticity, churn, competitive response and implementation cost.</p></article>
+      </section>
+    </main>
+    <script>
+      const money = (value, compact=true) => new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',notation:compact?'compact':'standard',maximumFractionDigits:1}).format(value);
+      fetch('../outputs/summary.json').then(r=>r.json()).then(data=>{
+        const h=data.headline;
+        const cards=[
+          [data.metadata.generated_order_lines.toLocaleString(),'validated order lines'],
+          [money(h.revenue),'synthetic revenue'],
+          [(h.contribution_margin*100).toFixed(1)+'%','contribution margin'],
+          [money(h.recoverable_opportunity),'modeled recovery'],
+        ];
+        document.querySelector('#metrics').innerHTML=cards.map(([v,l])=>`<div class="metric"><strong>${v}</strong><span>${l}</span></div>`).join('');
+        const max=Math.max(...data.by_category.map(d=>d.recoverable_opportunity));
+        document.querySelector('#bars').innerHTML=data.by_category.map(d=>`<div class="bar-row"><span>${d.label}</span><div class="bar"><i style="width:${d.recoverable_opportunity/max*100}%"></i></div><b>${money(d.recoverable_opportunity)}</b></div>`).join('');
+        const p=data.price_volume_mix;
+        document.querySelector('#bridge').innerHTML=[['Price',p.price_effect],['Volume',p.volume_effect],['Mix',p.mix_effect]].map(([l,v])=>`<div><small>${l}</small><strong>${v>=0?'+':''}${money(v)}</strong></div>`).join('');
+      });
+    </script>
+  </body>
+</html>
